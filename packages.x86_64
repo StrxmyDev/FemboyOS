@@ -1,0 +1,26 @@
+# Arch Linux live desktop and welcome experience
+base
+linux
+linux-firmware
+amd-ucode
+intel-ucode
+archlinux-keyring
+archinstall
+networkmanager
+plasma-desktop
+sddm
+konsole
+dolphin
+firefox
+ark
+pipewire
+pipewire-alsa
+pipewire-pulse
+wireplumber
+sudo
+git
+python
+python-gobject
+gtk4
+xdg-utils
+ttf-dejavu
